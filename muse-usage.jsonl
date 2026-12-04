@@ -1,1 +1,2 @@
-{"note":"Token usage was not exposed to this session, so no per-message counts could be recorded."}
+{"agent_id":"0262a714-7390-4171-a6bd-46406351ad25","message_id":"7e98b277-d7e3-4cbf-bb3e-4570e4e2dab0","created_at":1796343419,"input_tokens":1545271,"output_tokens":7887,"model":"ipnext/avocado-5.17-v2"}
+{"agent_id":"02552da6-ccea-46f2-94da-3cdd1c6b68a9","message_id":"212f4f5f-8dbf-44cb-afd9-da30f842a76c","created_at":1796343062,"input_tokens":1765104,"output_tokens":9320,"model":"ipnext/avocado-5.17-v2"}
