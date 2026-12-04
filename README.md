@@ -22,8 +22,7 @@ It needs no network and always writes the same bytes for the same story list.
 
 `draw.py` draws the image with Python (Pillow) from the story list in
 `stories.md`, using accurate continent data that includes Japan. The shipped
-image is `entry.png`; `main.py` regenerates it from `stories.md` and copies
-it to the output folder. Each story card carries a colour label for its
+image is `entry.png`; `main.py` just copies it to the output folder. Each story card carries a colour label for its
 category — see the "HOW TO READ" box in the image.
 
 ---
